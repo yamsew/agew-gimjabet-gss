@@ -97,7 +97,7 @@ app.post("/api/admin/login", rateLimit({ windowMs: 15 * 60 * 1000, limit: 8, sta
   res.cookie("admin_token", token, {
     httpOnly: true,
     secure: isProduction,
-    sameSite: "strict",
+    sameSite: isProduction ? "none" : "strict",
     maxAge: 2 * 60 * 60 * 1000,
     path: "/"
   });
@@ -105,7 +105,7 @@ app.post("/api/admin/login", rateLimit({ windowMs: 15 * 60 * 1000, limit: 8, sta
 });
 
 app.post("/api/admin/logout", (_req, res) => {
-  res.clearCookie("admin_token", { httpOnly: true, secure: isProduction, sameSite: "strict", path: "/" });
+  res.clearCookie("admin_token", { httpOnly: true, secure: isProduction, sameSite: isProduction ? "none" : "strict", path: "/" });
   res.json({ message: "Signed out." });
 });
 
