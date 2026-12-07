@@ -438,3 +438,9 @@ footer {
     .grade-accordion > summary { padding: 15px; font-size: 1.05rem; }
     .grade-hint { font-size: .7rem; }
 }
+
+
+/* Grade 11 and 12 subject streams */
+.stream-book-group { margin: 18px 0 22px; padding: 16px; background: #fff; border: 1px solid #dce8e1; border-radius: 10px; }
+.stream-book-group h3 { margin: 0 0 14px; padding-bottom: 9px; color: #0f5132; border-bottom: 2px solid #e8f5ee; font-size: 1.12rem; }
+.stream-book-group .book-grid { margin: 0; }
