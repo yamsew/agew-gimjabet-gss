@@ -375,3 +375,28 @@ footer {
     font-weight: 600;
     color: #0f5132;
 }
+
+
+/* Textbook library */
+.grade-books { display: grid; gap: 28px; margin: 24px 0; }
+.grade-book-group { background: #f8faf9; border: 1px solid #dce8e1; border-radius: 12px; padding: 20px; }
+.grade-book-group h3 { color: #0f5132; margin-bottom: 16px; font-size: 1.25rem; }
+.book-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.book-card { display: flex; align-items: center; gap: 12px; min-width: 0; padding: 14px; background: #fff; border: 1px solid #e5ece8; border-radius: 10px; }
+.book-icon { width: 40px; height: 40px; flex: 0 0 40px; display: grid; place-items: center; color: #198754; background: #e8f5ee; border-radius: 9px; }
+.book-info { flex: 1; min-width: 0; }
+.book-info h4 { color: #243b30; font-size: .98rem; }
+.book-info p { color: #6b7280; font-size: .78rem; }
+.book-card .btn-download { white-space: nowrap; padding: 8px 10px; font-size: .82rem; }
+.unavailable-books { margin-top: 18px; }
+.unavailable-books p, .book-source, .copyright-note { margin: 10px 0; }
+.book-source { padding-top: 12px; }
+.copyright-note { color: #66736b; font-size: .88rem; }
+#textbooks { display: block; scroll-margin-top: 120px; }
+
+@media (max-width: 600px) {
+    .section-card { padding: 20px 16px; }
+    .book-card { flex-wrap: wrap; }
+    .book-card .btn-download { margin-left: 52px; }
+    nav ul { justify-content: center; gap: 10px; }
+}

@@ -26,6 +26,7 @@
                     <li><a href="https://yamsew.github.io/agew-gimjabet-gss/#results" class="lang-am">የውጤት ማጣሪያ</a><a href="https://yamsew.github.io/agew-gimjabet-gss/#results" class="lang-en" style="display:none;">Results</a></li>
                     <li><a href="https://yamsew.github.io/agew-gimjabet-gss/#gallery" class="lang-am">ጋለሪ</a><a href="https://yamsew.github.io/agew-gimjabet-gss/#gallery" class="lang-en" style="display:none;">Gallery</a></li>
                     <li><a href="https://yamsew.github.io/agew-gimjabet-gss/#exams" class="lang-am">የፈተና ኖቶች</a><a href="https://yamsew.github.io/agew-gimjabet-gss/#exams" class="lang-en" style="display:none;">Exams (PDF)</a></li>
+                    <li><a href="https://yamsew.github.io/agew-gimjabet-gss/#textbooks" class="lang-am">መጽሐፍት</a><a href="https://yamsew.github.io/agew-gimjabet-gss/#textbooks" class="lang-en" style="display:none;">Textbooks</a></li>
                     <li><a href="https://yamsew.github.io/agew-gimjabet-gss/#contact" class="lang-am">አግኙን</a><a href="https://yamsew.github.io/agew-gimjabet-gss/#contact" class="lang-en" style="display:none;">Contact</a></li>
                     <li><button id="lang-toggle" class="btn-lang">አማርኛ</button></li>
                 </ul>
@@ -121,38 +122,145 @@
 
         <!-- የመማሪያ መጽሐፍት እና ኖቶች ማውረጃ (PDF & Notes) -->
         <section id="exams" class="section-card">
+            <span id="textbooks"></span>
             <h2><i class="fa-solid fa-file-pdf"></i> <span class="lang-am" style="display:none;">የመማሪያ መጽሐፍት እና የፈተና ኖቶች (PDF)</span><span class="lang-en">Textbooks & Exam Notes (PDF)</span></h2>
             <p class="lang-am" style="display:none;">ለተማሪዎች የሚረዱ መጽሐፍትን እና የትምህርት ኖቶችን ከዚህ በታች ማውረድ ይችላሉ።</p>
             <p class="lang-en">Download available textbooks and study documents below.</p>
             
             <div class="curriculum-intro">
-                <p class="lang-am" style="display:none;">የ9ኛ–12ኛ ክፍል አዲሱን ሥርዓተ ትምህርት መጽሐፍት ከአማራ ክልል ትምህርት ቢሮ ኦፊሴላዊ የመጽሐፍት ገጽ ይመልከቱ። በዚያ ገጽ ላይ ለ9ኛ እና 10ኛ ክፍል የተዘረዘሩ የትምህርት መጽሐፍት የPDF ሊንኮች አሉ።</p>
-                <p class="lang-en">Browse the new Grade 9–12 curriculum textbooks through the official Amhara National Regional State Education Bureau textbook page. Direct subject PDF links are listed there for Grades 9 and 10.</p>
-                <div class="exam-list">
-                    <div class="exam-item">
-                        <span><i class="fa-solid fa-book-open"></i> <strong>Grade 9</strong> <span class="lang-am" style="display:none;">– አዲስ ሥርዓተ ትምህርት</span><span class="lang-en">– New Curriculum</span></span>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-am" style="display:none;">መጽሐፍትን ይመልከቱ</a>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-en">View Books</a>
-                    </div>
-                    <div class="exam-item">
-                        <span><i class="fa-solid fa-book-open"></i> <strong>Grade 10</strong> <span class="lang-am" style="display:none;">– አዲስ ሥርዓተ ትምህርት</span><span class="lang-en">– New Curriculum</span></span>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-am" style="display:none;">መጽሐፍትን ይመልከቱ</a>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-en">View Books</a>
-                    </div>
-                    <div class="exam-item">
-                        <span><i class="fa-solid fa-book-open"></i> <strong>Grade 11</strong> <span class="lang-am" style="display:none;">– የትምህርት ዓይነቶች ዝርዝር</span><span class="lang-en">– Subject list</span></span>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-am" style="display:none;">ኦፊሴላዊ ገጹን ይክፈቱ</a>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-en">Open Official Page</a>
-                    </div>
-                    <div class="exam-item">
-                        <span><i class="fa-solid fa-book-open"></i> <strong>Grade 12</strong> <span class="lang-am" style="display:none;">– የትምህርት ዓይነቶች ዝርዝር</span><span class="lang-en">– Subject list</span></span>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-am" style="display:none;">ኦፊሴላዊ ገጹን ይክፈቱ</a>
-                        <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download lang-en">Open Official Page</a>
-                    </div>
+                <p class="lang-am" style="display:none;">ከታች የ9ኛ እና 10ኛ ክፍል አዲስ ሥርዓተ ትምህርት የተማሪ መጽሐፍትን በትምህርት ዓይነት መርጠው በቀጥታ ይክፈቱ። PDF ከተከፈተ በኋላ የDownload ምልክቱን በመጫን በስልክዎ ወይም በኮምፒውተርዎ ላይ ያስቀምጡት፤ ከዚያ ያለ Internet ማንበብ ይችላሉ።</p>
+                <p class="lang-en">Choose a subject below to open the official Grade 9 or Grade 10 student textbook PDF. After it opens, use the PDF viewer's Download button to save it to your device and read it offline.</p>
+                <div class="grade-books">
+                    <section class="grade-book-group">
+                        <h3><i class="fa-solid fa-graduation-cap"></i> Grade 9 <span class="lang-am" style="display:none;">/ 9ኛ ክፍል</span></h3>
+                        <div class="book-grid">
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Biology</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Biology-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Chemistry</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Chemistry-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Citizenship</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Citizenship-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>English</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-English-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Geography</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Geography-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>ICT</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-IT-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Mathematics</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Maths-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Physics</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Physics-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Health & Physical Education</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-HPE-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>History</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-History-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Economics</h4><p>Grade 9 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade9/G9-Economics-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                        </div>
+                    </section>
+                    <section class="grade-book-group">
+                        <h3><i class="fa-solid fa-graduation-cap"></i> Grade 10 <span class="lang-am" style="display:none;">/ 10ኛ ክፍል</span></h3>
+                        <div class="book-grid">
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Biology</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Biology-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Chemistry</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Chemistry-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Citizenship</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Citizenship-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>English</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-English-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Geography</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Geography-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>ICT</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-IT-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Mathematics</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Mathematics-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Physics</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Physics-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Health & Physical Education</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-HPE-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>History</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-History-STB-2023-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                    <article class="book-card">
+                        <div class="book-icon"><i class="fa-solid fa-book-open"></i></div>
+                        <div class="book-info"><h4>Economics</h4><p>Grade 10 · Student Textbook · 2023</p></div>
+                        <a class="btn-download" href="https://www.anrseb.gov.et/wp-content/uploads/New_Text_Books/Grade10/G10-Economics-STB-202-ANRSEB.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> Open PDF</a>
+                    </article>
+                        </div>
+                    </section>
                 </div>
-                <p class="lang-am" style="display:none;">ማስታወሻ፦ በአማራ ትምህርት ቢሮ ገጽ ላይ ለ11ኛ እና 12ኛ ክፍል የትምህርት ዓይነቶች ተዘርዝረዋል፤ ግን በዚያ ገጽ ላይ ቀጥተኛ የPDF ሊንኮች አልታዩም። ከመጠቀምዎ በፊት ከትምህርት ቤቱ ያረጋግጡ።</p>
-                <p class="lang-en">Note: The Amhara Education Bureau page lists Grade 11 and 12 subjects, but does not currently show direct PDF links for those grades. Please confirm textbook editions with the school before use.</p>
-                <p><a href="https://moe.gov.et/resources/" target="_blank" rel="noopener noreferrer">Ministry of Education – Resources & Publications</a></p>
+                <div class="grade-book-group unavailable-books">
+                    <h3>Grade 11 & Grade 12 <span class="lang-am" style="display:none;">/ 11ኛ እና 12ኛ ክፍል</span></h3>
+                    <p class="lang-am" style="display:none;">የትምህርት ዓይነቶች ዝርዝር በኦፊሴላዊው ገጽ ላይ አለ፤ ግን ቀጥተኛ PDF ማውረጃዎች አልተዘረዘሩም።</p>
+                    <p class="lang-en">The official page lists subjects for these grades, but does not currently provide direct PDF download links there.</p>
+                    <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer" class="btn-download">Open official textbook list</a>
+                </div>
+                <p class="book-source"><strong>Official source:</strong> <a href="https://anrseb.gov.et/downloads/new-textbooks/" target="_blank" rel="noopener noreferrer">Amhara National Regional State Education Bureau</a> · <a href="https://moe.gov.et/resources/" target="_blank" rel="noopener noreferrer">Ministry of Education resources</a></p>
+                <p class="copyright-note lang-am" style="display:none;">ማስታወሻ፦ መጽሐፍቱ በኦፊሴላዊው የትምህርት ቢሮ ሰርቨር ላይ ይገኛሉ። ይህ ድረ-ገጽ የመጽሐፍቱን ፋይሎች አይቀዳም፤ ተማሪዎች ኦፊሴላዊውን PDF አውርደው ለOffline ንባብ ማስቀመጥ ይችላሉ።</p>
+                <p class="copyright-note lang-en">Books are opened from the official education bureau's server. This website links to the official PDFs rather than republishing copyrighted files. Students can save downloaded PDFs for offline reading.</p>
             </div>
             <hr>
             <h3 class="lang-am" style="display:none;">በድረ-ገጹ ውስጥ የተጫኑ ተጨማሪ ሰነዶች</h3>
