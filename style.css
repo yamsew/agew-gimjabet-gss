@@ -400,3 +400,41 @@ footer {
     .book-card .btn-download { margin-left: 52px; }
     nav ul { justify-content: center; gap: 10px; }
 }
+
+
+/* Click-to-expand grade textbook sections */
+.grade-accordion { padding: 0; overflow: hidden; }
+.grade-accordion > summary {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 18px 20px;
+    margin: 0;
+    color: #0f5132;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    user-select: none;
+}
+.grade-accordion > summary::-webkit-details-marker { display: none; }
+.grade-accordion > summary::after {
+    content: "+";
+    margin-left: auto;
+    color: #198754;
+    font-size: 1.5rem;
+    line-height: 1;
+}
+.grade-accordion[open] > summary::after { content: "−"; }
+.grade-accordion[open] > summary { border-bottom: 1px solid #dce8e1; }
+.grade-accordion > summary:hover { background: #edf6f0; }
+.grade-hint { margin-left: auto; color: #6b7280; font-size: .78rem; font-weight: 500; }
+.grade-accordion[open] .grade-hint { display: none; }
+.grade-accordion .book-grid,
+.grade-accordion .grade-resource-content { padding: 18px; }
+.grade-accordion .book-grid { padding-top: 0; }
+.grade-resource-content p { margin-bottom: 12px; }
+@media (max-width: 600px) {
+    .grade-accordion > summary { padding: 15px; font-size: 1.05rem; }
+    .grade-hint { font-size: .7rem; }
+}
