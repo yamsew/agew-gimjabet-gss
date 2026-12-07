@@ -1,6 +1,6 @@
 // ቋንቋ መቀየሪያ (Language Switcher Logic)
 const langToggleBtn = document.getElementById('lang-toggle');
-let currentLang = 'am';
+let currentLang = 'en';
 
 langToggleBtn.addEventListener('click', function() {
     const amElements = document.querySelectorAll('.lang-am');
