@@ -54,17 +54,34 @@ app.get("/api/health", async (_req, res) => {
   }
 });
 
-// Fictitious demonstration result only. Never place real student records here.
-app.get("/api/demo/results/:studentId", (req, res) => {
+// Only fictitious demonstration records are stored in PostgreSQL.
+app.get("/api/demo/results/:studentId", async (req, res) => {
   const studentId = String(req.params.studentId || "").trim().toUpperCase();
-  if (studentId !== "AGSS-101") {
-    return res.status(404).json({ message: "Demo student record not found." });
+  if (!/^[A-Z0-9-]{3,30}$/.test(studentId)) {
+    return res.status(400).json({ message: "Invalid demo student ID." });
   }
-  return res.json({
-    demo: true,
-    student: { id: "AGSS-101", name: "Demo Student", grade: "Grade 10" },
-    result: { total: 88, unit: "percent", status: "Pass", remark: "Demonstration record only" }
-  });
+  try {
+    const result = await pool.query(
+      "SELECT student_code, display_name, grade, total_percent FROM demo_records WHERE student_code = $1",
+      [studentId]
+    );
+    if (result.rowCount === 0) {
+      return res.status(404).json({ message: "Demo student record not found." });
+    }
+    const record = result.rows[0];
+    return res.json({
+      demo: true,
+      student: { id: record.student_code, name: record.display_name, grade: record.grade },
+      result: {
+        total: Number(record.total_percent),
+        unit: "percent",
+        status: Number(record.total_percent) >= 50 ? "Pass" : "Needs review",
+        remark: "Demonstration record only"
+      }
+    });
+  } catch (_error) {
+    return res.status(503).json({ message: "Demo results are temporarily unavailable." });
+  }
 });
 
 function requireAdmin(req, res, next) {
